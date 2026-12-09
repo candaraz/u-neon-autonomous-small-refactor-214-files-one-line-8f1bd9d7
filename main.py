@@ -1,6 +1,6 @@
 import os
 
-ENTRY = "refactor: renamed one variable; 214 files changed, 213 for moral support"
+ENTRY = "refactor: fixed one review comment in 214 files: the file, plus its 213 closest relatives"
 
 
 def main() -> None:
